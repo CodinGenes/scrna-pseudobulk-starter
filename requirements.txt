@@ -1,0 +1,10 @@
+# Core dependencies for python/simulate_pseudoreplication_demo.py
+numpy>=1.26
+scipy>=1.12
+matplotlib>=3.8
+
+# Optional dependencies for production python/pseudobulk_pydeseq2.py runs
+# anndata>=0.10
+# decoupler>=1.6
+# pydeseq2>=0.4.8
+# pandas>=2.1
